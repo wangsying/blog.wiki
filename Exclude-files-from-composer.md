@@ -4,10 +4,16 @@ Add the directory where the file you want to replace is located in the classmap 
 
 ## For example
 
-old file(ignore loading): src\sso\vendor\laravel\framework\src\Illuminate\Database\Connectors\MySqlConnector.php
-<br>
-new file(will be loaded): src\threat\overrides\vendor\laravel\ramework\src\Illuminate\Database\Connectors\MySqlConnector.php
+old file(ignore loading): 
+```
+src\sso\vendor\laravel\framework\src\Illuminate\Database\Connectors\MySqlConnector.php
+```
+new file(will be loaded): 
+```
+src\threat\overrides\vendor\laravel\ramework\src\Illuminate\Database\Connectors\MySqlConnector.php
+```
 
+composer.json:
 ```
 "autoload": {
         "psr-4": {
